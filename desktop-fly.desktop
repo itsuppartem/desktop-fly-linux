@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Desktop Fly
+Comment=Fruit fly on the desktop, driven by the FlyWire brain map
+Exec=python3 /home/artek/Projects/desktop-fly-linux/desktop-fly
+Path=/home/artek/Projects/desktop-fly-linux
+Icon=applications-science
+Terminal=false
+Type=Application
+Categories=Utility;

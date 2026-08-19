@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+DesktopFly
+*.png
+!assets/**
+.idea/
+.vscode/
